@@ -2,7 +2,7 @@
 
 **English** | [Русский](README.ru.md)
 
-A DeepSeek Harness plugin that shows your [PlusVibeAPI](https://plusvibeapi.ru) balance
+A DeepSeek Harness plugin that shows your [PlusVibeAPI](https://plusvibeapi.ru/?ref=EGB3H5DJ) balance
 right under the message box, next to the context meter — and a card of what you have
 spent: today, this month, this chat, and the last days as a chart.
 
