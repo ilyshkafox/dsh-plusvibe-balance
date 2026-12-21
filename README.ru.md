@@ -2,7 +2,7 @@
 
 [English](README.md) | **Русский**
 
-Плагин для DeepSeek Harness: показывает остаток баланса [PlusVibeAPI](https://plusvibeapi.ru)
+Плагин для DeepSeek Harness: показывает остаток баланса [PlusVibeAPI](https://plusvibeapi.ru/?ref=EGB3H5DJ)
 прямо под полем ввода, рядом с индикатором контекста, и карточку трат — за сегодня, за
 месяц, за этот чат и график по дням.
 
