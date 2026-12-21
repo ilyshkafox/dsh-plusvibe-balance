@@ -194,3 +194,15 @@ Written and maintained by **ilyshkafox** — <ilyshkafox@mail.ru>.
 
 Email is fine for anything that does not fit an issue. It is a personal mailbox, so
 please put the project name in the subject; an unsolicited attachment is not opened.
+
+
+## 💛 Support the author
+
+The plugin is **free** — I don't need anything from you 🙌  
+But if you'd like to say thanks and support the project, there's an easy way:
+
+👉 **Sign up for PlusVibe API using my referral link** — it costs you nothing, and I get a tiny kickback as a thank-you for the plugin.
+
+🔗 https://plusvibeapi.ru/?ref=EGB3H5DJ
+
+Thanks for using the plugin! ❤️
